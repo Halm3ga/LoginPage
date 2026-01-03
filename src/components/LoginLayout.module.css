@@ -1,0 +1,49 @@
+
+.loginLay{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 100px auto;
+    padding: 4px;
+    border: 2px solid #0051ff;
+    border-radius: 15px;
+    width: 100%;
+    height: 400px;
+    width: 400px;
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+    
+}
+.Uname{
+    margin: 12px 0;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 100%;
+    max-width: 300px;
+}
+.Pword{
+    margin: 12px 0;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 100%;
+    max-width: 300px;
+}
+.submit{
+    margin: 12px 0;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 100%;
+    max-width: 300px;
+    background-color: #0051ff;
+    color: white;
+    cursor: pointer;
+}
+.hed{
+    font-size: 34px;
+    font-weight: bold;
+    margin-bottom: 16px;
+    color: #0051ff;
+}
